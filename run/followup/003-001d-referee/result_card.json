@@ -1,0 +1,80 @@
+{
+  "schema": "sai.followup.result_card/v1",
+  "headline": "Corn's projected stability rides on a disavowed GDD artifact: replacing it halves damage (−2.8% vs −7.2% at +1°C) and the pooled model reverses the direction; soybean is robust.",
+  "status": "completed",
+  "metrics": [
+    {
+      "label": "Corn damage at +1°C (scenario b: era-A GDD)",
+      "value": "−2.8%",
+      "baseline": "−7.2%",
+      "baseline_label": "published era-B (001-001-adaptation/results/e4_impacts_dual_era.csv)",
+      "note": "Replacing the disavowed near-zero GDD coefficient with era-A's identified estimate halves corn damage; this is the cancellation probe"
+    },
+    {
+      "label": "Corn damage at +1°C (pooled model era-B, scenario a)",
+      "value": "−6.5%",
+      "baseline": "−7.2%",
+      "baseline_label": "published era-B (e4_impacts_dual_era.csv)",
+      "note": "Pooled model is the page's preferred inference object; direction reverses — era-B less damaging than era-A at +1–3°C"
+    },
+    {
+      "label": "Corn threshold lever at +4°C (thr 29 vs 30, scenario c)",
+      "value": "−44.1%",
+      "baseline": "−36.2%",
+      "baseline_label": "published era-B at threshold 30 (e4_impacts_dual_era.csv)",
+      "note": "7.9 pp swing from one-degree threshold shift — larger than any cell-to-cell change in the published table"
+    },
+    {
+      "label": "Soy GDD:eraB t-statistic",
+      "value": "2.05",
+      "baseline": "1.75 (corn GDD:eraB)",
+      "baseline_label": "e1_coefficients.csv, pooled_1950_2020_interaction_eraAthr",
+      "note": "Only era interaction approaching significance; both point toward less damage post-2005 but are unidentifiable in a 15-year window"
+    },
+    {
+      "label": "5.1% mechanism: bins form verification",
+      "value": "−5.08% (computed from bins coefs)",
+      "baseline": "−7.61% (piecewise KDD × 11 dd)",
+      "baseline_label": "coef_table_paper_sample.csv piecewise spec",
+      "note": "bins spec: loss of productive day (bin_27_30 = +0.0164) + gain of hot day (bin_36_Inf = −0.0344) = −5.08%; not polynomial, not data vintage"
+    }
+  ],
+  "tables": [
+    {
+      "title": "Corn E4 sensitivity (+1 to +4°C, % yield impact)",
+      "columns": ["Scenario", "+1°C", "+2°C", "+3°C", "+4°C"],
+      "rows": [
+        ["Published era-A", "−6.5", "−15.1", "−25.4", "−36.5"],
+        ["Published era-B", "−7.2", "−16.0", "−25.8", "−36.2"],
+        ["(a) Pooled era-A", "−7.0", "−16.0", "−26.5", "−37.6"],
+        ["(a) Pooled era-B", "−6.5", "−15.1", "−25.2", "−36.0"],
+        ["(b) Era-B KDD + era-A GDD", "−2.8", "−7.7", "−14.7", "−23.3"],
+        ["(c) Era-B at threshold 29°C", "−9.8", "−20.9", "−32.6", "−44.1"]
+      ],
+      "highlight_row": 4
+    },
+    {
+      "title": "C14 precipitation × heat interaction (corn)",
+      "columns": ["Temperature bin", "Low precip coef", "High precip coef", "Direction"],
+      "rows": [
+        ["30–33°C", "−0.0202", "−0.0081", "Less negative (supports mitigation)"],
+        [">36°C", "−0.0145", "−0.0819", "More negative 5.6× (reversal — sparse data)"]
+      ],
+      "highlight_row": 1
+    }
+  ],
+  "figures": [
+    {
+      "file": "results/fig_e4_sensitivity.png",
+      "caption": "E4 sensitivity for corn (left) and soybean (right): published curves vs three defensible alternatives. Corn's era-B 'stability' reverses under the pooled model and collapses under the cancellation probe; soybean is more robust.",
+      "alt": "Line plots of projected yield impact vs warming level for six scenarios, separately for corn and soybean. Corn shows large spread across scenarios; soybean shows narrower spread."
+    }
+  ],
+  "notes": [
+    "Published cells reproduced to ≤0.005 pp using production weights (exp(yhat0)×areaHarv from era-A fixest FE model); prior study used realized weights (≤0.12 pp).",
+    "Scenario (c) applies era-B coefficients to threshold-29 climate variables — a cross-threshold application, as the referee intends, not a re-estimated model.",
+    "card_corrections.csv rows C4a–C4d: (a) 5.1% mechanism corrected from 'data through 2020' to bins form; (b) corn stability conclusion softened; (c) C14 partial replication added to page; (d) 2012 OOS sign corrected.",
+    "Full sensitivity table, margins CSV, and C14 precipitation CSV at results/."
+  ],
+  "report_file": "report.md"
+}

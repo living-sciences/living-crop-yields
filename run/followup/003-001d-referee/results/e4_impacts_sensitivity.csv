@@ -1,0 +1,49 @@
+"scenario","source","crop","shift_C","impact_pct"
+"published_eraA","per-era coefs, era-A threshold 29","corn",1,-6.47000311312427
+"published_eraA","per-era coefs, era-A threshold 29","corn",2,-15.1482804333544
+"published_eraA","per-era coefs, era-A threshold 29","corn",3,-25.4363512074311
+"published_eraA","per-era coefs, era-A threshold 29","corn",4,-36.5266933088818
+"published_eraA","per-era coefs, era-A threshold 30","soy",1,-5.00423039393618
+"published_eraA","per-era coefs, era-A threshold 30","soy",2,-12.0007208139121
+"published_eraA","per-era coefs, era-A threshold 30","soy",3,-20.5256706317069
+"published_eraA","per-era coefs, era-A threshold 30","soy",4,-29.9596328193265
+"published_eraB","per-era coefs, era-B threshold 30","corn",1,-7.24556330658475
+"published_eraB","per-era coefs, era-B threshold 30","corn",2,-15.986763209954
+"published_eraB","per-era coefs, era-B threshold 30","corn",3,-25.8323130910091
+"published_eraB","per-era coefs, era-B threshold 30","corn",4,-36.1983490732091
+"published_eraB","per-era coefs, era-B threshold 30","soy",1,-4.10077661957746
+"published_eraB","per-era coefs, era-B threshold 30","soy",2,-10.3849184073931
+"published_eraB","per-era coefs, era-B threshold 30","soy",3,-18.4216222755739
+"published_eraB","per-era coefs, era-B threshold 30","soy",4,-27.593224236136
+"(a)_pooled_eraA","pooled model main effects, threshold 29","corn",1,-7.00467846255476
+"(a)_pooled_eraA","pooled model main effects, threshold 29","corn",2,-16.0345388620008
+"(a)_pooled_eraA","pooled model main effects, threshold 29","corn",3,-26.4885340328936
+"(a)_pooled_eraA","pooled model main effects, threshold 29","corn",4,-37.5852757389284
+"(a)_pooled_eraB","pooled model era-B total, threshold 29","corn",1,-6.50989728771254
+"(a)_pooled_eraB","pooled model era-B total, threshold 29","corn",2,-15.081927666327
+"(a)_pooled_eraB","pooled model era-B total, threshold 29","corn",3,-25.1572819913795
+"(a)_pooled_eraB","pooled model era-B total, threshold 29","corn",4,-35.9860475427116
+"(a)_pooled_eraA","pooled model main effects, threshold 30","soy",1,-5.03082085892455
+"(a)_pooled_eraA","pooled model main effects, threshold 30","soy",2,-12.049588969549
+"(a)_pooled_eraA","pooled model main effects, threshold 30","soy",3,-20.5912399201679
+"(a)_pooled_eraA","pooled model main effects, threshold 30","soy",4,-30.0358314162921
+"(a)_pooled_eraB","pooled model era-B total, threshold 30","soy",1,-4.67517961580524
+"(a)_pooled_eraB","pooled model era-B total, threshold 30","soy",2,-11.3525622061686
+"(a)_pooled_eraB","pooled model era-B total, threshold 30","soy",3,-19.5950999421764
+"(a)_pooled_eraB","pooled model era-B total, threshold 30","soy",4,-28.8047491118943
+"(b)_eraB_KDD_eraA_GDD","era-B KDD (-0.006326) + era-A GDD (0.000265), threshold 30","corn",1,-2.77275117531753
+"(b)_eraB_KDD_eraA_GDD","era-B KDD (-0.006326) + era-A GDD (0.000265), threshold 30","corn",2,-7.73956702057407
+"(b)_eraB_KDD_eraA_GDD","era-B KDD (-0.006326) + era-A GDD (0.000265), threshold 30","corn",3,-14.7414484925056
+"(b)_eraB_KDD_eraA_GDD","era-B KDD (-0.006326) + era-A GDD (0.000265), threshold 30","corn",4,-23.3082574912501
+"(b)_eraB_KDD_eraA_GDD","era-B KDD (-0.006341) + era-A GDD (0.000277), threshold 30","soy",1,-5.23333614757895
+"(b)_eraB_KDD_eraA_GDD","era-B KDD (-0.006341) + era-A GDD (0.000277), threshold 30","soy",2,-12.4715362740747
+"(b)_eraB_KDD_eraA_GDD","era-B KDD (-0.006341) + era-A GDD (0.000277), threshold 30","soy",3,-21.2264538931495
+"(b)_eraB_KDD_eraA_GDD","era-B KDD (-0.006341) + era-A GDD (0.000277), threshold 30","soy",4,-30.8564009836852
+"(c)_eraB_thr29","era-B coefs applied at threshold 29 (vs era-B native threshold 30)","corn",1,-9.83591514153509
+"(c)_eraB_thr29","era-B coefs applied at threshold 29 (vs era-B native threshold 30)","corn",2,-20.9070271195505
+"(c)_eraB_thr29","era-B coefs applied at threshold 29 (vs era-B native threshold 30)","corn",3,-32.5684090034594
+"(c)_eraB_thr29","era-B coefs applied at threshold 29 (vs era-B native threshold 30)","corn",4,-44.1076799527665
+"(c)_eraB_thr29","era-B coefs applied at threshold 29 (vs era-B native threshold 30)","soy",1,-7.39491075507965
+"(c)_eraB_thr29","era-B coefs applied at threshold 29 (vs era-B native threshold 30)","soy",2,-16.6727437274725
+"(c)_eraB_thr29","era-B coefs applied at threshold 29 (vs era-B native threshold 30)","soy",3,-27.1148626138485
+"(c)_eraB_thr29","era-B coefs applied at threshold 29 (vs era-B native threshold 30)","soy",4,-37.9588313774802

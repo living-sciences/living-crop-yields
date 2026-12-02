@@ -1,0 +1,130 @@
+{
+  "instruction_summary": "Recompute the E4 projection table under defensible coefficient alternatives (pooled model, era-A GDD, threshold lever), report omitted era-B interaction terms and C14 precipitation partial replication, and identify the source of the 5.1% corn damage figure.",
+  "completed": true,
+  "steps": [
+    {
+      "description": "Read referee and cold-reader reports, E1 coefficients, E4 published results, C14 JSON, paper-sample CSV",
+      "command": "Read files at followup_staging/shared-data/review/referee.md, cold.md; eval/followup/001-001-adaptation/results/e1_coefficients.csv, e4_impacts_dual_era.csv; replication/codebase/results/precip_quartile_coef.csv, coef_table_paper_sample.csv; verify/C14.json",
+      "exit_code": 0,
+      "outputs": ["Read-only"]
+    },
+    {
+      "description": "Installed R arrow package to ~/R/library (required by e4_sensitivity.R)",
+      "command": "Rscript -e \".libPaths(c('~/R/library', .libPaths())); install.packages('arrow', lib='~/R/library', repos='https://cloud.r-project.org')\"",
+      "exit_code": 0,
+      "outputs": ["~/R/library/arrow"]
+    },
+    {
+      "description": "Ran E4 sensitivity analysis: validated published cells, computed scenarios (a)(b)(c) for corn and soy using production weights",
+      "command": "Rscript workspace/scripts/e4_sensitivity.R",
+      "exit_code": 0,
+      "outputs": [
+        "results/e4_impacts_sensitivity.csv",
+        "results/_validation_check.csv"
+      ]
+    },
+    {
+      "description": "Extracted GDD:eraB interactions and threshold margins (item 2), C14 precipitation row (item 3), 5.1% mechanism (item 4)",
+      "command": "python3 workspace/scripts/items_2_3_4.py",
+      "exit_code": 0,
+      "outputs": [
+        "results/margins.csv",
+        "results/c14_precip.csv",
+        "results/mechanism_51_note.json"
+      ]
+    },
+    {
+      "description": "Generated E4 sensitivity comparison figure",
+      "command": "python3 workspace/scripts/make_figure.py",
+      "exit_code": 0,
+      "outputs": ["results/fig_e4_sensitivity.png"]
+    },
+    {
+      "description": "Wrote findings.md, card_corrections.csv, report.md, followup_summary.json, result_card.json",
+      "command": "Write files",
+      "exit_code": 0,
+      "outputs": [
+        "results/findings.md",
+        "results/card_corrections.csv",
+        "report.md",
+        "followup_summary.json",
+        "result_card.json"
+      ]
+    }
+  ],
+  "key_results": {
+    "validation_max_abs_diff_pp": "0.005",
+    "corn_eraB_published_plus1C": "-7.25%",
+    "corn_scenario_b_plus1C": "-2.77%",
+    "corn_scenario_a_pooled_eraB_plus1C": "-6.51%",
+    "corn_scenario_c_thr29_plus1C": "-9.84%",
+    "corn_threshold_lever_swing_plus4C_pp": "-7.9",
+    "soy_GDD_eraB_t_stat": "2.05",
+    "c14_bin30_33_high_precip": "-0.0081",
+    "c14_bin30_33_low_precip": "-0.0202",
+    "c14_bin36inf_high_precip": "-0.0819",
+    "c14_bin36inf_low_precip": "-0.0145",
+    "bins_derived_51pct": "-5.08%",
+    "piecewise_KDD_11dd_pct": "7.61%"
+  },
+  "comparison_to_original": [
+    {
+      "quantity": "Published era-B corn impact at +1°C",
+      "original": "-7.25%",
+      "followup": "-7.25% (reproduced to 0.005 pp using production weights)",
+      "source_file": "001-001-adaptation/results/e4_impacts_dual_era.csv",
+      "note": "Validation passes; production weights give tighter match than referee's realized weights"
+    },
+    {
+      "quantity": "Era-B corn impact at +1°C under pooled model (scenario a)",
+      "original": "-7.25% (published per-era)",
+      "followup": "-6.51% (pooled era-B at era-A threshold 29)",
+      "source_file": "001-001-adaptation/results/e4_impacts_dual_era.csv",
+      "note": "Direction reverses: pooled era-B shows less damage than era-A at +1-3°C"
+    },
+    {
+      "quantity": "Era-B corn impact at +1°C with era-A GDD (scenario b)",
+      "original": "-7.25% (published per-era with artifact GDD)",
+      "followup": "-2.77% (era-B KDD + era-A GDD)",
+      "source_file": "001-001-adaptation/results/e4_impacts_dual_era.csv",
+      "note": "Corn damage halved when artifact GDD coefficient replaced; artifact is the driver of apparent stability"
+    },
+    {
+      "quantity": "Corn threshold-lever swing at +4°C",
+      "original": "0 pp (table caption says 'no cell moves >2.4 pp')",
+      "followup": "-7.9 pp (era-B at thr 29 vs thr 30)",
+      "source_file": "001-001-adaptation/results/e4_impacts_dual_era.csv",
+      "note": "Threshold lever is 7.9 pp at +4°C, larger than any cell-to-cell change in the published table"
+    },
+    {
+      "quantity": "5.1% corn damage figure",
+      "original": "Unexplained (prior study said 'data through 2020')",
+      "followup": "-5.08% from bins spec: -bin_27_30 (0.0164) + bin_36_Inf (-0.0344)",
+      "source_file": "replication/codebase/results/coef_table_paper_sample.csv",
+      "note": "bins form, not polynomial; prior explanation was wrong"
+    },
+    {
+      "quantity": "C14 precipitation mitigation at >36°C",
+      "original": "Not reported on page (claim absent entirely)",
+      "followup": "High-precip -0.0819 vs low-precip -0.0145 (5.6x more negative — reversal)",
+      "source_file": "replication/codebase/results/precip_quartile_coef.csv",
+      "note": "Partial replication per C14.json; page should disclose with sparse-data caveat"
+    }
+  ],
+  "artifacts": [
+    "results/e4_impacts_sensitivity.csv",
+    "results/margins.csv",
+    "results/c14_precip.csv",
+    "results/mechanism_51_note.json",
+    "results/findings.md",
+    "results/card_corrections.csv",
+    "results/fig_e4_sensitivity.png",
+    "report.md"
+  ],
+  "deviations": [
+    "R arrow package was not installed; installed to ~/R/library for this session",
+    "Scenario (c) applies era-B coefficients to threshold-29 climate variables (cross-threshold), consistent with referee's intended probe rather than a re-estimated model at threshold 29",
+    "14 corn / 21 soy county-year NAs in 1960-1988 baseline dropped with na.rm=TRUE (matches production script)"
+  ],
+  "remaining": []
+}

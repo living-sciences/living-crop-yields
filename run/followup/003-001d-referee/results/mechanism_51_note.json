@@ -1,0 +1,10 @@
+{
+  "bins_corn_bin27_30": 0.0163551916295952,
+  "bins_corn_bin36_Inf": -0.0343968295636387,
+  "bins_derived_51pct": -5.08,
+  "piecewise_KDD_per_dd_pct": 0.6917,
+  "piecewise_KDD_11dd_pct": 7.61,
+  "source_bins": "coef_table_paper_sample.csv spec=bins crop=corn GDD_lower=0",
+  "source_piecewise": "coef_table_paper_sample.csv spec=piecewise crop=corn GDD_lower=0",
+  "conclusion": "5.1% is from bins form: bin_36_Inf (-0.0344) minus benefit of bin_27_30 (+0.0164); 7.6% is from piecewise KDD coefficient (-0.00692/dd \u00d7 11 dd); different model forms, not data vintage"
+}

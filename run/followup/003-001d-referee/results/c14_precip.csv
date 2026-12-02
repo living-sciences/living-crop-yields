@@ -1,0 +1,3 @@
+claim,temperature_bin,low_precip_coef,low_precip_se,high_precip_coef,high_precip_se,direction,source
+C14_precip_mitigates_heat,bin_30_33,-0.0202043811033906,0.00523307747752334,-0.00806795754854219,0.00243090723000519,less negative (supports mitigation),replication/codebase/results/precip_quartile_coef.csv
+C14_precip_mitigates_heat,bin_36_Inf,-0.0145409772718141,0.00696100781569853,-0.0819251310442115,0.0133083347764156,more negative (reversal),replication/codebase/results/precip_quartile_coef.csv

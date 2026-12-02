@@ -1,0 +1,13 @@
+item,crop,variable,coef,se,t_stat,source
+GDD_eraB_interaction,corn,GDD,0.000206926335514043,4.04279121596213e-05,5.118,"e1_coefficients.csv, label=pooled_1950_2020_interaction_eraAthr"
+GDD_eraB_interaction,corn,GDD:eraB,1.61079170249656e-05,9.20143661710071e-06,1.751,"e1_coefficients.csv, label=pooled_1950_2020_interaction_eraAthr"
+GDD_eraB_interaction,soy,GDD,0.000275000776658458,3.47822441929618e-05,7.906,"e1_coefficients.csv, label=pooled_1950_2020_interaction_eraAthr"
+GDD_eraB_interaction,soy,GDD:eraB,1.08630814336983e-05,5.29525351575236e-06,2.051,"e1_coefficients.csv, label=pooled_1950_2020_interaction_eraAthr"
+threshold_lever_corn_1C,corn,era-B thr30 vs thr29 at +1C,-7.24556330658475,,,"e4_impacts_sensitivity.csv: published_eraB=-7.25%, (c)_eraB_thr29=-9.84%, swing=-2.59pp"
+threshold_lever_corn_2C,corn,era-B thr30 vs thr29 at +2C,-15.986763209954,,,"e4_impacts_sensitivity.csv: published_eraB=-15.99%, (c)_eraB_thr29=-20.91%, swing=-4.92pp"
+threshold_lever_corn_3C,corn,era-B thr30 vs thr29 at +3C,-25.8323130910091,,,"e4_impacts_sensitivity.csv: published_eraB=-25.83%, (c)_eraB_thr29=-32.57%, swing=-6.74pp"
+threshold_lever_corn_4C,corn,era-B thr30 vs thr29 at +4C,-36.1983490732091,,,"e4_impacts_sensitivity.csv: published_eraB=-36.20%, (c)_eraB_thr29=-44.11%, swing=-7.91pp"
+threshold_lever_corn_1C,soy,era-B thr30 vs thr29 at +1C,-4.10077661957746,,,"e4_impacts_sensitivity.csv: published_eraB=-4.10%, (c)_eraB_thr29=-7.39%, swing=-3.29pp"
+threshold_lever_corn_2C,soy,era-B thr30 vs thr29 at +2C,-10.3849184073931,,,"e4_impacts_sensitivity.csv: published_eraB=-10.38%, (c)_eraB_thr29=-16.67%, swing=-6.29pp"
+threshold_lever_corn_3C,soy,era-B thr30 vs thr29 at +3C,-18.4216222755739,,,"e4_impacts_sensitivity.csv: published_eraB=-18.42%, (c)_eraB_thr29=-27.11%, swing=-8.69pp"
+threshold_lever_corn_4C,soy,era-B thr30 vs thr29 at +4C,-27.593224236136,,,"e4_impacts_sensitivity.csv: published_eraB=-27.59%, (c)_eraB_thr29=-37.96%, swing=-10.37pp"
