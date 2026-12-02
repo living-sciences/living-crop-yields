@@ -1,0 +1,35 @@
+[
+    {
+        "id": "S1",
+        "phase": "replicate",
+        "claim_ids": ["C7"],
+        "code_ref": "climate_data_yields-main/R_analysis/figures/response_functions.R:3-5",
+        "paper_span": "",
+        "observation": "The response_functions.R script called select(-term) on the output of marginaleffects::hypotheses(), but the installed version of marginaleffects returns a column named 'hypothesis' (not 'term'). This caused a runtime error in the original code.",
+        "why_suspicious": "The code was written for an older API of marginaleffects. This is a package-version compatibility issue, not a methodological flaw, but it means the code could not run as shipped without patching.",
+        "confidence": 0.95,
+        "status": "patched"
+    },
+    {
+        "id": "S2",
+        "phase": "replicate",
+        "claim_ids": ["C5"],
+        "code_ref": "climate_data_yields-main/R_analysis/analysis/regress.R:40",
+        "paper_span": "",
+        "observation": "run_out_of_sample_prediction uses floor(0.85 * length(years)) = floor(0.85*56) = 47 training years. The paper specifies 48 of 56 years for the training/test split.",
+        "why_suspicious": "Using 47 instead of 48 training years is a minor deviation from the paper's stated design but systematically changes the training set size. Corrected in wrapper function for Step 7.",
+        "confidence": 0.85,
+        "status": "patched"
+    },
+    {
+        "id": "S3",
+        "phase": "replicate",
+        "claim_ids": ["C14"],
+        "code_ref": "climate_data_yields-main/R_analysis/analysis/clean_data.R",
+        "paper_span": "",
+        "observation": "The precipitation quartile check (Step 10) shows that the extreme-heat bin (>36°C) is more negatively associated with yields in HIGH-precipitation counties than in LOW-precipitation counties. This reverses the expected direction of the C14 interaction (high precip should moderate heat damage).",
+        "why_suspicious": "The reversal at extreme temperatures (bin_36_Inf: high=-0.0819 vs low=-0.0145) may reflect that high-precipitation counties rarely experience extreme heat, so the coefficient is estimated from very few observations and is noisy. Alternatively, it could indicate a true confound (cooler, wetter counties with more agricultural diversity showing more extreme yield responses to rare heat events).",
+        "confidence": 0.5,
+        "status": "open"
+    }
+]

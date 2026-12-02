@@ -1,0 +1,4 @@
+"crop","stat","estimate","ci_lo","ci_hi","units"
+"corn","precip_optimum_in",24.5130964479514,NA,NA,"inches"
+"corn","40vs29_pct_logpct",-121.804850863761,-171.861983229594,-71.7477184979286,"log-pct"
+"soy","precip_optimum_in",27.0399503509231,NA,NA,"inches"

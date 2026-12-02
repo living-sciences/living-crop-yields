@@ -1,0 +1,154 @@
+{
+    "environment": {
+        "python_version": "3.12.8",
+        "R_version": "4.6.2",
+        "gpu_available": false,
+        "gpu_model": "none",
+        "key_packages": {
+            "fixest": "installed (version via R)",
+            "arrow": "installed",
+            "marginaleffects": "installed",
+            "doParallel": "installed",
+            "doRNG": "installed",
+            "sf": "installed (compiled from source)",
+            "here": "installed",
+            "pacman": "installed"
+        },
+        "cores_available": 32,
+        "platform": "linux x86_64"
+    },
+    "step_results": {
+        "step1": {
+            "status": "success",
+            "key_result": "DATA=/workspace/data/hogan-schlenker-dataverse-XRMDBW",
+            "fixes": ["trimws() added to init.R; data_path.txt updated; user R library created"]
+        },
+        "step2": {
+            "status": "success",
+            "key_result": {
+                "corn_N": 106494,
+                "soy_N": 82450,
+                "paper_corn_N": 105981,
+                "paper_soy_N": 82385,
+                "corn_pct_diff": 0.5,
+                "soy_pct_diff": 0.08
+            }
+        },
+        "step3": {
+            "status": "success",
+            "key_result": {
+                "models_saved": 12,
+                "within_r2_corn_bins": 0.308,
+                "within_r2_corn_poly": 0.306,
+                "within_r2_corn_piecewise": 0.298,
+                "within_r2_soy_bins": 0.284,
+                "within_r2_soy_poly": 0.282,
+                "within_r2_soy_piecewise": 0.266,
+                "response_function_rows": 1342
+            },
+            "fixes": ["marginaleffects column 'term' -> 'hypothesis'; patched select(-term) to select(-any_of(...))"]
+        },
+        "step4": {
+            "status": "success",
+            "key_result": {
+                "corn_GDD_lb0_optimal_KDD": 29,
+                "corn_GDD_lb10_optimal_KDD": 29,
+                "soy_GDD_lb0_optimal_KDD": 30,
+                "soy_GDD_lb10_optimal_KDD": 30,
+                "paper_expected_corn": 29,
+                "paper_expected_soy": 30,
+                "exact_integer_match": true
+            }
+        },
+        "step5": {
+            "status": "success",
+            "key_result": {
+                "corn_precip_optimum_in": 24.51,
+                "soy_precip_optimum_in": 27.04,
+                "paper_corn_precip_optimum_in": 25.0,
+                "paper_soy_precip_optimum_in": 27.2,
+                "corn_pct_diff": 2.0,
+                "soy_pct_diff": 0.6,
+                "corn_40C_vs_29C_pct_fullday": -121.8,
+                "corn_40C_vs_29C_pct_1hour": -5.1
+            }
+        },
+        "step6": {
+            "status": "success",
+            "key_result": {
+                "corn_KDD_ts": -0.00692,
+                "corn_KDD_cs": -0.00688,
+                "soy_KDD_ts": -0.00618,
+                "soy_KDD_cs": -0.00603,
+                "qualitative_match": "both specs show negative KDD, positive GDD; response shapes qualitatively similar"
+            }
+        },
+        "step7": {
+            "status": "success",
+            "key_result": {
+                "corn_bins_mean_pct_seed123": 15.75,
+                "corn_piecewise_mean_pct_seed123": 15.63,
+                "corn_poly_mean_pct_seed123": 15.79,
+                "corn_tavg_mean_pct_seed123": 5.69,
+                "soy_bins_mean_pct_seed123": 14.23,
+                "soy_piecewise_mean_pct_seed123": 13.91,
+                "soy_poly_mean_pct_seed123": 14.44,
+                "soy_tavg_mean_pct_seed123": 5.62,
+                "seed_to_seed_spread_max": 0.3,
+                "qualitative_ordering_confirmed": true
+            }
+        },
+        "step8": {
+            "status": "success",
+            "key_result": {
+                "north_N": 42807,
+                "interior_N": 27390,
+                "south_N": 36297,
+                "north_wr2": 0.314,
+                "interior_wr2": 0.349,
+                "south_wr2": 0.311,
+                "qualitative_shape_consistent": true
+            }
+        },
+        "step9": {
+            "status": "success",
+            "key_result": {
+                "corn_early_N": 53364,
+                "corn_late_N": 53130,
+                "soy_early_N": 36254,
+                "soy_late_N": 46196,
+                "qualitative_shape_consistent": true
+            }
+        },
+        "step10": {
+            "status": "partial",
+            "key_result": {
+                "low_bin_30_33": -0.0202,
+                "low_bin_33_36": -0.0221,
+                "low_bin_36_Inf": -0.0145,
+                "high_bin_30_33": -0.0081,
+                "high_bin_33_36": -0.0224,
+                "high_bin_36_Inf": -0.0819,
+                "note": "bin_30_33 confirms C14 (less negative in high precip); bin_36_Inf reverses C14 (more negative in high precip, likely sparse extreme-heat data in wetter counties)"
+            }
+        }
+    },
+    "not_attempted": [
+        {
+            "item": "Cotton (all exhibits: Fig 1C, cotton columns of Fig 2/3, Tables A2-A4/A5)",
+            "reason": "By design — no cotton weather feather or cotton yield data in staged XRMDBW deposit. Staged inputs contain only corn and soy feathers."
+        },
+        {
+            "item": "Fig 2 / SI Fig A4/A24 Hadley III scenario impacts",
+            "reason": "By design — Hadley HCM3 scenario output not staged. Uniform warming scenarios (SI Table A5) are computable but not attempted as separate step."
+        },
+        {
+            "item": "Conley spatial SEs (conleyPanel)",
+            "reason": "conleyPanel not recovered from Dropbox. State-clustered SEs used throughout per approved substitution."
+        },
+        {
+            "item": "SI Table A5 uniform +1..+10°C warming scenarios",
+            "reason": "Not included in the step plan. Would require re-indexing dday/time ladders. Available in climate.R generate_shifted_climate_variables but not executed."
+        }
+    ]
+}

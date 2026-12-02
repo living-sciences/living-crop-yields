@@ -1,0 +1,21 @@
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+In write_ipc_impl(x = x, sink = sink, version = version, chunk_size = chunk_size,  :
+  write_feather(version = 2) has been superseded by write_ipc_file().
+Done.

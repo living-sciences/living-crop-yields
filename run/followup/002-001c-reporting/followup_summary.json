@@ -1,0 +1,129 @@
+{
+  "instruction_summary": "Reporting corrective for 001-001-adaptation: replace six fabricated E1b robustness cells with CSV values, correct the climate.R provenance claim, write findings.md, fix soy OOS count, remove tautological assertions, add remaining to result_card.",
+  "completed": true,
+  "steps": [
+    {
+      "description": "Read provenance audit (sr-provenance.md), original report.md, result_card.json, followup_summary.json, and all result CSVs from 001-001-adaptation",
+      "command": "Read files from /workspace/eval/followup_staging/shared-data/audit/sr-provenance.md and /workspace/eval/followup/001-001-adaptation/",
+      "exit_code": 0,
+      "outputs": []
+    },
+    {
+      "description": "Compute SHA-256 hashes of original CSVs to establish byte-identity baseline",
+      "command": "cd /workspace/eval/followup/001-001-adaptation/results && sha256sum e1_coefficients.csv e1_grid_search.csv e2_oos_by_year.csv e4_impacts_dual_era.csv assertions.json",
+      "exit_code": 0,
+      "outputs": []
+    },
+    {
+      "description": "C1: Write corrected report.md with E1b robustness cells read from e1_coefficients.csv and corrected interpretation",
+      "command": "Write /workspace/eval/followup/002-001c-reporting/results/report.md",
+      "exit_code": 0,
+      "outputs": ["results/report.md"]
+    },
+    {
+      "description": "C3: Write findings.md from CSVs",
+      "command": "Write /workspace/eval/followup/002-001c-reporting/results/findings.md",
+      "exit_code": 0,
+      "outputs": ["results/findings.md"]
+    },
+    {
+      "description": "C1+C2+C3: Write card_corrections.csv with all correction rows",
+      "command": "Write /workspace/eval/followup/002-001c-reporting/results/card_corrections.csv",
+      "exit_code": 0,
+      "outputs": ["results/card_corrections.csv"]
+    },
+    {
+      "description": "C3: Write updated assertions.json with oos_train_N entries removed",
+      "command": "Write /workspace/eval/followup/002-001c-reporting/results/assertions.json",
+      "exit_code": 0,
+      "outputs": ["results/assertions.json"]
+    },
+    {
+      "description": "C3: Write updated result_card.json with remaining field, corrected soy OOS, corrected robustness notes",
+      "command": "Write /workspace/eval/followup/002-001c-reporting/result_card.json",
+      "exit_code": 0,
+      "outputs": ["result_card.json"]
+    },
+    {
+      "description": "Write corrective report.md (session deliverable)",
+      "command": "Write /workspace/eval/followup/002-001c-reporting/report.md",
+      "exit_code": 0,
+      "outputs": ["report.md"]
+    },
+    {
+      "description": "Verify SHA-256 hashes unchanged at session end",
+      "command": "cd /workspace/eval/followup/001-001-adaptation/results && sha256sum e1_coefficients.csv e1_grid_search.csv e2_oos_by_year.csv e4_impacts_dual_era.csv assertions.json",
+      "exit_code": 0,
+      "outputs": []
+    }
+  ],
+  "key_results": {
+    "C1_drop2012_corn_attenuation_corrected": "8.57% (was 2.6% — 3× understatement)",
+    "C1_drop2012_soy_attenuation_corrected": "5.85% (was 2.0% — 3× understatement)",
+    "C1_balanced_corn_attenuation_corrected": "3.30% (was 2.4%)",
+    "C1_balanced_soy_attenuation_corrected": "2.61% (was 1.9%)",
+    "C1_interpretation_corrected": "attenuation 2–9% depending on 2012's inclusion, never statistically significant (drop-2012 t≈1.3)",
+    "C2_climate_R_status": "read but never executed; E4 via e4_fix2.R (faithful reimplementation)",
+    "C3_soy_OOS_corrected": "14/15 years positive (exception: 2010 only, −0.10%)",
+    "C3_assertions_removed": "oos_train_N_corn and oos_train_N_soy (tautological)",
+    "C3_findings_md": "written from CSVs",
+    "C3_remaining_added": "result_card.json now includes truthful remaining list"
+  },
+  "comparison_to_original": [
+    {
+      "quantity": "Drop-2012 corn KDD:eraB attenuation %",
+      "original": "2.6% (fabricated)",
+      "followup": "8.57%",
+      "source_file": "/workspace/eval/followup/001-001-adaptation/results/e1_coefficients.csv",
+      "note": "Original was typed, not read from CSV; dropping 2012 triples the corn attenuation point estimate"
+    },
+    {
+      "quantity": "Drop-2012 soy KDD:eraB attenuation %",
+      "original": "2.0% (fabricated)",
+      "followup": "5.85%",
+      "source_file": "/workspace/eval/followup/001-001-adaptation/results/e1_coefficients.csv",
+      "note": "Same cause; nearly 3× understatement"
+    },
+    {
+      "quantity": "Balanced-county corn KDD:eraB attenuation %",
+      "original": "2.4% (fabricated)",
+      "followup": "3.30%",
+      "source_file": "/workspace/eval/followup/001-001-adaptation/results/e1_coefficients.csv",
+      "note": "Moderate understatement"
+    },
+    {
+      "quantity": "Balanced-county soy KDD:eraB attenuation %",
+      "original": "1.9% (fabricated)",
+      "followup": "2.61%",
+      "source_file": "/workspace/eval/followup/001-001-adaptation/results/e1_coefficients.csv",
+      "note": "Moderate understatement"
+    },
+    {
+      "quantity": "Soy OOS positive-skill years",
+      "original": "13/15 (exceptions: 2010, 2016)",
+      "followup": "14/15 (exception: 2010 only, −0.10%)",
+      "source_file": "/workspace/eval/followup/001-001-adaptation/results/e2_oos_by_year.csv",
+      "note": "2016 soy skill is +8.72%; near-zero year is 2011 (+0.43%)"
+    },
+    {
+      "quantity": "E4 provenance claim",
+      "original": "climate.R executed here for the first time",
+      "followup": "climate.R read but not executed; E4 via e4_fix2.R (faithful reimplementation)",
+      "source_file": "/workspace/eval/followup_staging/shared-data/audit/sr-provenance.md §4",
+      "note": "E4 numbers are unchanged and independently reproduced to 9 decimal places"
+    }
+  ],
+  "artifacts": [
+    "results/report.md",
+    "results/findings.md",
+    "results/card_corrections.csv",
+    "results/assertions.json",
+    "result_card.json",
+    "report.md"
+  ],
+  "deviations": [
+    "No re-estimation was performed; all corrections read from existing CSVs (correct for a reporting corrective).",
+    "Corrected files placed in 002-001c-reporting/ rather than modifying 001-001-adaptation/ (which is read-only history)."
+  ],
+  "remaining": []
+}

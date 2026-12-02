@@ -1,0 +1,372 @@
+=== Loading data ===
+
+=== A. Panel count assertions ===
+Warning messages:
+1: In read_feather(pth) : 'read_feather' is deprecated.
+Use 'read_ipc_file' instead.
+See help("Deprecated")
+2: In read_feather(file.path(DATA_PATH, "yields", "yieldData.feather")) :
+  'read_feather' is deprecated.
+Use 'read_ipc_file' instead.
+See help("Deprecated")
+Warning messages:
+1: In read_feather(pth) : 'read_feather' is deprecated.
+Use 'read_ipc_file' instead.
+See help("Deprecated")
+2: In read_feather(file.path(DATA_PATH, "yields", "yieldData.feather")) :
+  'read_feather' is deprecated.
+Use 'read_ipc_file' instead.
+See help("Deprecated")
+Warning messages:
+1: In read_feather(pth) : 'read_feather' is deprecated.
+Use 'read_ipc_file' instead.
+See help("Deprecated")
+2: In read_feather(file.path(DATA_PATH, "yields", "yieldData.feather")) :
+  'read_feather' is deprecated.
+Use 'read_ipc_file' instead.
+See help("Deprecated")
+Warning messages:
+1: In read_feather(pth) : 'read_feather' is deprecated.
+Use 'read_ipc_file' instead.
+See help("Deprecated")
+2: In read_feather(file.path(DATA_PATH, "yields", "yieldData.feather")) :
+  'read_feather' is deprecated.
+Use 'read_ipc_file' instead.
+See help("Deprecated")
+Era A corn: 106494 (expected 106494)Era A soy:  82450  (expected 82450)Era B corn: 21691 (expected 21691)Era B soy:  20255  (expected 20255)
+=== E1a: Grid search per era ===
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+corn era A GDD_lb=0 doneNOTE: 15/0 fixed-effect singletons were removed (15 observations).
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+corn era A GDD_lb=10 doneWarning messages:
+1: In read_feather(pth) : 'read_feather' is deprecated.
+Use 'read_ipc_file' instead.
+See help("Deprecated")
+2: In read_feather(file.path(DATA_PATH, "yields", "yieldData.feather")) :
+  'read_feather' is deprecated.
+Use 'read_ipc_file' instead.
+See help("Deprecated")
+3: In read_feather(pth) : 'read_feather' is deprecated.
+Use 'read_ipc_file' instead.
+See help("Deprecated")
+4: In read_feather(file.path(DATA_PATH, "yields", "yieldData.feather")) :
+  'read_feather' is deprecated.
+Use 'read_ipc_file' instead.
+See help("Deprecated")
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+soy era A GDD_lb=0 doneNOTE: 35/0 fixed-effect singletons were removed (35 observations).
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+soy era A GDD_lb=10 doneWarning messages:
+1: In read_feather(pth) : 'read_feather' is deprecated.
+Use 'read_ipc_file' instead.
+See help("Deprecated")
+2: In read_feather(file.path(DATA_PATH, "yields", "yieldData.feather")) :
+  'read_feather' is deprecated.
+Use 'read_ipc_file' instead.
+See help("Deprecated")
+3: In read_feather(pth) : 'read_feather' is deprecated.
+Use 'read_ipc_file' instead.
+See help("Deprecated")
+4: In read_feather(file.path(DATA_PATH, "yields", "yieldData.feather")) :
+  'read_feather' is deprecated.
+Use 'read_ipc_file' instead.
+See help("Deprecated")
+NOTE: 77/0 fixed-effect singletons were removed (77 observations).
+NOTE: 77/0 fixed-effect singletons were removed (77 observations).
+NOTE: 77/0 fixed-effect singletons were removed (77 observations).
+NOTE: 77/0 fixed-effect singletons were removed (77 observations).
+NOTE: 77/0 fixed-effect singletons were removed (77 observations).
+NOTE: 77/0 fixed-effect singletons were removed (77 observations).
+NOTE: 77/0 fixed-effect singletons were removed (77 observations).
+NOTE: 77/0 fixed-effect singletons were removed (77 observations).
+NOTE: 77/0 fixed-effect singletons were removed (77 observations).
+NOTE: 77/0 fixed-effect singletons were removed (77 observations).
+NOTE: 77/0 fixed-effect singletons were removed (77 observations).
+NOTE: 77/0 fixed-effect singletons were removed (77 observations).
+NOTE: 77/0 fixed-effect singletons were removed (77 observations).
+NOTE: 77/0 fixed-effect singletons were removed (77 observations).
+NOTE: 77/0 fixed-effect singletons were removed (77 observations).
+NOTE: 77/0 fixed-effect singletons were removed (77 observations).
+NOTE: 77/0 fixed-effect singletons were removed (77 observations).
+NOTE: 77/0 fixed-effect singletons were removed (77 observations).
+NOTE: 77/0 fixed-effect singletons were removed (77 observations).
+corn era B GDD_lb=0 doneNOTE: 77/0 fixed-effect singletons were removed (77 observations).
+NOTE: 77/0 fixed-effect singletons were removed (77 observations).
+NOTE: 77/0 fixed-effect singletons were removed (77 observations).
+NOTE: 77/0 fixed-effect singletons were removed (77 observations).
+NOTE: 77/0 fixed-effect singletons were removed (77 observations).
+NOTE: 77/0 fixed-effect singletons were removed (77 observations).
+NOTE: 77/0 fixed-effect singletons were removed (77 observations).
+NOTE: 77/0 fixed-effect singletons were removed (77 observations).
+NOTE: 77/0 fixed-effect singletons were removed (77 observations).
+NOTE: 77/0 fixed-effect singletons were removed (77 observations).
+NOTE: 77/0 fixed-effect singletons were removed (77 observations).
+NOTE: 77/0 fixed-effect singletons were removed (77 observations).
+NOTE: 77/0 fixed-effect singletons were removed (77 observations).
+NOTE: 77/0 fixed-effect singletons were removed (77 observations).
+NOTE: 77/0 fixed-effect singletons were removed (77 observations).
+NOTE: 77/0 fixed-effect singletons were removed (77 observations).
+NOTE: 77/0 fixed-effect singletons were removed (77 observations).
+NOTE: 77/0 fixed-effect singletons were removed (77 observations).
+NOTE: 77/0 fixed-effect singletons were removed (77 observations).
+corn era B GDD_lb=10 doneWarning messages:
+1: In read_feather(pth) : 'read_feather' is deprecated.
+Use 'read_ipc_file' instead.
+See help("Deprecated")
+2: In read_feather(file.path(DATA_PATH, "yields", "yieldData.feather")) :
+  'read_feather' is deprecated.
+Use 'read_ipc_file' instead.
+See help("Deprecated")
+3: In read_feather(pth) : 'read_feather' is deprecated.
+Use 'read_ipc_file' instead.
+See help("Deprecated")
+4: In read_feather(file.path(DATA_PATH, "yields", "yieldData.feather")) :
+  'read_feather' is deprecated.
+Use 'read_ipc_file' instead.
+See help("Deprecated")
+NOTE: 60/0 fixed-effect singletons were removed (60 observations).
+NOTE: 60/0 fixed-effect singletons were removed (60 observations).
+NOTE: 60/0 fixed-effect singletons were removed (60 observations).
+NOTE: 60/0 fixed-effect singletons were removed (60 observations).
+NOTE: 60/0 fixed-effect singletons were removed (60 observations).
+NOTE: 60/0 fixed-effect singletons were removed (60 observations).
+NOTE: 60/0 fixed-effect singletons were removed (60 observations).
+NOTE: 60/0 fixed-effect singletons were removed (60 observations).
+NOTE: 60/0 fixed-effect singletons were removed (60 observations).
+NOTE: 60/0 fixed-effect singletons were removed (60 observations).
+NOTE: 60/0 fixed-effect singletons were removed (60 observations).
+NOTE: 60/0 fixed-effect singletons were removed (60 observations).
+NOTE: 60/0 fixed-effect singletons were removed (60 observations).
+NOTE: 60/0 fixed-effect singletons were removed (60 observations).
+NOTE: 60/0 fixed-effect singletons were removed (60 observations).
+NOTE: 60/0 fixed-effect singletons were removed (60 observations).
+NOTE: 60/0 fixed-effect singletons were removed (60 observations).
+NOTE: 60/0 fixed-effect singletons were removed (60 observations).
+NOTE: 60/0 fixed-effect singletons were removed (60 observations).
+soy era B GDD_lb=0 doneNOTE: 60/0 fixed-effect singletons were removed (60 observations).
+NOTE: 60/0 fixed-effect singletons were removed (60 observations).
+NOTE: 60/0 fixed-effect singletons were removed (60 observations).
+NOTE: 60/0 fixed-effect singletons were removed (60 observations).
+NOTE: 60/0 fixed-effect singletons were removed (60 observations).
+NOTE: 60/0 fixed-effect singletons were removed (60 observations).
+NOTE: 60/0 fixed-effect singletons were removed (60 observations).
+NOTE: 60/0 fixed-effect singletons were removed (60 observations).
+NOTE: 60/0 fixed-effect singletons were removed (60 observations).
+NOTE: 60/0 fixed-effect singletons were removed (60 observations).
+NOTE: 60/0 fixed-effect singletons were removed (60 observations).
+NOTE: 60/0 fixed-effect singletons were removed (60 observations).
+NOTE: 60/0 fixed-effect singletons were removed (60 observations).
+NOTE: 60/0 fixed-effect singletons were removed (60 observations).
+NOTE: 60/0 fixed-effect singletons were removed (60 observations).
+NOTE: 60/0 fixed-effect singletons were removed (60 observations).
+NOTE: 60/0 fixed-effect singletons were removed (60 observations).
+NOTE: 60/0 fixed-effect singletons were removed (60 observations).
+NOTE: 60/0 fixed-effect singletons were removed (60 observations).
+soy era B GDD_lb=10 doneWarning messages:
+1: In read_feather(pth) : 'read_feather' is deprecated.
+Use 'read_ipc_file' instead.
+See help("Deprecated")
+2: In read_feather(file.path(DATA_PATH, "yields", "yieldData.feather")) :
+  'read_feather' is deprecated.
+Use 'read_ipc_file' instead.
+See help("Deprecated")
+3: In read_feather(pth) : 'read_feather' is deprecated.
+Use 'read_ipc_file' instead.
+See help("Deprecated")
+4: In read_feather(file.path(DATA_PATH, "yields", "yieldData.feather")) :
+  'read_feather' is deprecated.
+Use 'read_ipc_file' instead.
+See help("Deprecated")
+Saved e1_grid_search.csv
+
+Grid search summary:
+  era crop GDD_lower opt_KDD band_min band_max
+1   A corn         0      29       29       29
+2   A  soy         0      30       30       30
+3   B corn         0      30       30       30
+4   B  soy         0      30       30       30
+5   A corn        10      29       29       29
+6   A  soy        10      30       30       30
+7   B corn        10      30       30       30
+8   B  soy        10      30       30       30
+                                     band_label touches_bound
+1 grid-likelihood band, not clustered inference         FALSE
+2 grid-likelihood band, not clustered inference         FALSE
+3 grid-likelihood band, not clustered inference         FALSE
+4 grid-likelihood band, not clustered inference         FALSE
+5 grid-likelihood band, not clustered inference         FALSE
+6 grid-likelihood band, not clustered inference         FALSE
+7 grid-likelihood band, not clustered inference         FALSE
+8 grid-likelihood band, not clustered inference         FALSE
+Era A opt: corn=29, soy=30Era B opt: corn=30, soy=30Warning messages:
+1: In read_feather(pth) : 'read_feather' is deprecated.
+Use 'read_ipc_file' instead.
+See help("Deprecated")
+2: In read_feather(file.path(DATA_PATH, "yields", "yieldData.feather")) :
+  'read_feather' is deprecated.
+Use 'read_ipc_file' instead.
+See help("Deprecated")
+Warning messages:
+1: In read_feather(pth) : 'read_feather' is deprecated.
+Use 'read_ipc_file' instead.
+See help("Deprecated")
+2: In read_feather(file.path(DATA_PATH, "yields", "yieldData.feather")) :
+  'read_feather' is deprecated.
+Use 'read_ipc_file' instead.
+See help("Deprecated")
+Warning messages:
+1: In read_feather(pth) : 'read_feather' is deprecated.
+Use 'read_ipc_file' instead.
+See help("Deprecated")
+2: In read_feather(file.path(DATA_PATH, "yields", "yieldData.feather")) :
+  'read_feather' is deprecated.
+Use 'read_ipc_file' instead.
+See help("Deprecated")
+Warning messages:
+1: In read_feather(pth) : 'read_feather' is deprecated.
+Use 'read_ipc_file' instead.
+See help("Deprecated")
+2: In read_feather(file.path(DATA_PATH, "yields", "yieldData.feather")) :
+  'read_feather' is deprecated.
+Use 'read_ipc_file' instead.
+See help("Deprecated")
+
+=== Fitting per-era piecewise regressions ===
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+NOTE: 77/0 fixed-effect singletons were removed (77 observations).
+NOTE: 60/0 fixed-effect singletons were removed (60 observations).
+
+=== E1b: Pooled interaction model ===
+Warning messages:
+1: In read_feather(pth) : 'read_feather' is deprecated.
+Use 'read_ipc_file' instead.
+See help("Deprecated")
+2: In read_feather(file.path(DATA_PATH, "yields", "yieldData.feather")) :
+  'read_feather' is deprecated.
+Use 'read_ipc_file' instead.
+See help("Deprecated")
+Warning messages:
+1: In read_feather(pth) : 'read_feather' is deprecated.
+Use 'read_ipc_file' instead.
+See help("Deprecated")
+2: In read_feather(file.path(DATA_PATH, "yields", "yieldData.feather")) :
+  'read_feather' is deprecated.
+Use 'read_ipc_file' instead.
+See help("Deprecated")
+NOTE: 16/0 fixed-effect singletons were removed (16 observations).
+NOTE: 31/0 fixed-effect singletons were removed (31 observations).
+Corn interaction:
+                variable          coef           se      N
+KDD                  KDD -6.704156e-03 5.945555e-04 128169
+KDD:eraB        KDD:eraB  1.804800e-04 4.589015e-04 128169
+GDD                  GDD  2.069263e-04 4.042791e-05 128169
+GDD:eraB        GDD:eraB  1.610792e-05 9.201437e-06 128169
+         attenuation_pct  2.692062e+00           NA 128169
+Soy interaction:
+                variable          coef           se      N
+KDD                  KDD -6.181926e-03 3.300525e-04 102674
+KDD:eraB        KDD:eraB  1.323363e-04 4.272301e-04 102674
+GDD                  GDD  2.750008e-04 3.478224e-05 102674
+GDD:eraB        GDD:eraB  1.086308e-05 5.295254e-06 102674
+         attenuation_pct  2.140698e+00           NA 102674
+NOTE: 16/0 fixed-effect singletons were removed (16 observations).
+NOTE: 31/0 fixed-effect singletons were removed (31 observations).
+Warning messages:
+1: In read_feather(pth) : 'read_feather' is deprecated.
+Use 'read_ipc_file' instead.
+See help("Deprecated")
+2: In read_feather(file.path(DATA_PATH, "yields", "yieldData.feather")) :
+  'read_feather' is deprecated.
+Use 'read_ipc_file' instead.
+See help("Deprecated")
+Warning messages:
+1: In read_feather(pth) : 'read_feather' is deprecated.
+Use 'read_ipc_file' instead.
+See help("Deprecated")
+2: In read_feather(file.path(DATA_PATH, "yields", "yieldData.feather")) :
+  'read_feather' is deprecated.
+Use 'read_ipc_file' instead.
+See help("Deprecated")
+
+=== E1c: Chebyshev polynomial per era ===
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+NOTE: 77/0 fixed-effect singletons were removed (77 observations).
+NOTE: 60/0 fixed-effect singletons were removed (60 observations).
+NOTE: 16/0 fixed-effect singletons were removed (16 observations).
+NOTE: 31/0 fixed-effect singletons were removed (31 observations).
+Error in data.frame(label = label, crop = crop, era = "pooled_A_B", substrate = "PRISM-feather",  : 
+  arguments imply differing number of rows: 1, 0
+Calls: extract_poly_int_rows -> data.frame
+Execution halted

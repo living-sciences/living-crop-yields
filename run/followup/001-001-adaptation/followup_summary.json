@@ -1,0 +1,123 @@
+{
+  "instruction_summary": "Era-split SR2009 piecewise model (1950-2005 vs 2006-2020), out-of-sample record for 2006-2020, and projection update under both eras' response functions — all on PRISM feathers.",
+  "completed": true,
+  "steps": [
+    {
+      "description": "Read replication artifacts, operator notes, recency research",
+      "command": "Read files: replication_report.md, operator_notes.md, recency-research.md, replication_log.json, threshold_grid_search.csv",
+      "exit_code": 0,
+      "outputs": []
+    },
+    {
+      "description": "E1a grid search per era×crop (GDD_lb=0 primary + 10 robustness, KDD 20-38 integer grid)",
+      "command": "Rscript --vanilla scripts/e1_e2_e4_analysis.R (grid_search section)",
+      "exit_code": 0,
+      "outputs": ["results/e1_grid_search.csv"]
+    },
+    {
+      "description": "E1a per-era piecewise regressions, E1b pooled interaction, E1c Chebyshev poly, response figures",
+      "command": "Rscript --vanilla scripts/e1b_e2_e4_continuation.R",
+      "exit_code": 0,
+      "outputs": [
+        "results/e1_coefficients.csv",
+        "results/e1_response_corn.png",
+        "results/e1_response_soy.png"
+      ]
+    },
+    {
+      "description": "E2 out-of-sample record 2006-2020: fit era-A model, predict 2006-2020, score per year",
+      "command": "Rscript --vanilla scripts/e1b_e2_e4_continuation.R (E2 section)",
+      "exit_code": 0,
+      "outputs": [
+        "results/e2_oos_by_year.csv",
+        "results/e2_oos_figure.png"
+      ]
+    },
+    {
+      "description": "E4 projection update: era-A and era-B coefficients on 1960-1988 baseline, uniform +1-4C shifts (fix: na.rm, baseline from era-A model)",
+      "command": "Rscript --vanilla scripts/e4_fix2.R",
+      "exit_code": 0,
+      "outputs": ["results/e4_impacts_dual_era.csv"]
+    },
+    {
+      "description": "Assertions JSON (panel counts, grid-bound flags, regression N)",
+      "command": "Rscript --vanilla scripts/e1b_e2_e4_continuation.R (assertions section)",
+      "exit_code": 0,
+      "outputs": ["results/assertions.json"]
+    }
+  ],
+  "key_results": {
+    "era_A_corn_KDD_threshold": "29°C (identical to replication)",
+    "era_B_corn_KDD_threshold": "30°C (1°C shift from era-A)",
+    "era_A_soy_KDD_threshold": "30°C",
+    "era_B_soy_KDD_threshold": "30°C (unchanged)",
+    "corn_KDD_eraB_attenuation_pct": "2.7% (SE 6.8%, not significant)",
+    "soy_KDD_eraB_attenuation_pct": "2.1% (SE 6.9%, not significant)",
+    "corn_OOS_2012_skill": "+24.5% RMSE reduction vs trend-only",
+    "soy_OOS_2012_skill": "+13.0% RMSE reduction vs trend-only",
+    "corn_OOS_mean_bias_across_years": "positive (model under-predicts realized trend)",
+    "e4_corn_plus4C_eraA": "-36.5%",
+    "e4_corn_plus4C_eraB": "-36.2%",
+    "e4_soy_plus4C_eraA": "-30.0%",
+    "e4_soy_plus4C_eraB": "-27.6%"
+  },
+  "comparison_to_original": [
+    {
+      "quantity": "Corn KDD threshold (era-A)",
+      "original": "29°C",
+      "followup": "29°C",
+      "source_file": "/workspace/eval/replication/codebase/results/threshold_grid_search.csv",
+      "note": "Exact match; era-A panel is same substrate as replication"
+    },
+    {
+      "quantity": "Soy KDD threshold (era-A)",
+      "original": "30°C",
+      "followup": "30°C",
+      "source_file": "/workspace/eval/replication/codebase/results/threshold_grid_search.csv",
+      "note": "Exact match"
+    },
+    {
+      "quantity": "Era-A corn panel N (1950-2005)",
+      "original": "106,494",
+      "followup": "106,494",
+      "source_file": "/workspace/eval/replication/replication_log.json (step 2)",
+      "note": "Exact match"
+    },
+    {
+      "quantity": "Era-A soy panel N (1950-2005)",
+      "original": "82,450",
+      "followup": "82,450",
+      "source_file": "/workspace/eval/replication/replication_log.json (step 2)",
+      "note": "Exact match"
+    },
+    {
+      "quantity": "Corn KDD coef era-A vs era-B",
+      "original": "Era-A: -0.006917 (this study)",
+      "followup": "Era-B: -0.006326",
+      "source_file": "/workspace/eval/followup/001-001-adaptation/results/e1_coefficients.csv",
+      "note": "Era-B 8.5% smaller in absolute value; KDD:eraB not significant in pooled interaction"
+    }
+  ],
+  "artifacts": [
+    "results/e1_coefficients.csv",
+    "results/e1_grid_search.csv",
+    "results/e1_response_corn.png",
+    "results/e1_response_soy.png",
+    "results/e2_oos_by_year.csv",
+    "results/e2_oos_figure.png",
+    "results/e4_impacts_dual_era.csv",
+    "results/assertions.json"
+  ],
+  "deviations": [
+    "climate.R was never executed in Phase 1 (audit A1); first run here. Baseline 1960-1988 (shipped, year<1989) rather than paper's 1960-1989 — noted, not corrected per instruction.",
+    "Era-B E4 baseline predictions use era-A model yhat0 (not era-B model in-sample) because 1960-1988 is outside era-B training window; this is the appropriate counterfactual but differs from climate.R pattern.",
+    "1000-rep Fig-3-style random-split OOS exercise is out of scope (worker-scale; recency-research.md §7, continuation only).",
+    "Weather extension 2021-2025 is out of scope; E2 stops at 2020.",
+    "Era-B corn GDD coefficient is near-zero (-0.000028), reflecting collinearity in 15-year window, not a genuine agronomic signal."
+  ],
+  "remaining": [
+    "1000-rep random-split OOS exercise (Fig-3 style, C6/C17 analog for extended window) — worker-scale",
+    "Weather extension 2021-2025 (PRISM daily grids + NASS yields 2021-2025) — worker-scale, separate staged step per instruction",
+    "E5 heterogeneity analysis (DT-hybrid adoption, irrigation proxies) — lower priority, data-gated"
+  ]
+}

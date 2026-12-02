@@ -1,0 +1,195 @@
+Loading required package: pacman
+Loading panel for corn GDD_lb= 0 
+  N = 106494 
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+  kdd= 20 ll= 6438.9 
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+  kdd= 21 ll= 7121.6 
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+  kdd= 22 ll= 7808.2 
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+  kdd= 23 ll= 8531.4 
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+  kdd= 24 ll= 9320.9 
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+  kdd= 25 ll= 10163.8 
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+  kdd= 26 ll= 11016.6 
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+  kdd= 27 ll= 11810.6 
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+  kdd= 28 ll= 12421.1 
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+  kdd= 29 ll= 12699.8 
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+  kdd= 30 ll= 12532.9 
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+  kdd= 31 ll= 11888.2 
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+  kdd= 32 ll= 10794.6 
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+  kdd= 33 ll= 9383.5 
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+  kdd= 34 ll= 7849.1 
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+  kdd= 35 ll= 6386.6 
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+  kdd= 36 ll= -632.6 
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+  kdd= 37 ll= 4126.8 
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+  kdd= 38 ll= 3453.6 
+corn GDD_lb= 0 => optimal KDD_lower: 29 
+Loading panel for corn GDD_lb= 10 
+  N = 106494 
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+  kdd= 20 ll= 7694.5 
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+  kdd= 21 ll= 8278.6 
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+  kdd= 22 ll= 8850.6 
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+  kdd= 23 ll= 9452.4 
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+  kdd= 24 ll= 10111.8 
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+  kdd= 25 ll= 10809.4 
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+  kdd= 26 ll= 11501.8 
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+  kdd= 27 ll= 12128.5 
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+  kdd= 28 ll= 12577.8 
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+  kdd= 29 ll= 12723.2 
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+  kdd= 30 ll= 12473.7 
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+  kdd= 31 ll= 11810.5 
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+  kdd= 32 ll= 10759.6 
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+  kdd= 33 ll= 9438 
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+  kdd= 34 ll= 8019.1 
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+  kdd= 35 ll= 6675 
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+  kdd= 36 ll= 366.2 
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+  kdd= 37 ll= 4601 
+NOTE: 15/0 fixed-effect singletons were removed (15 observations).
+  kdd= 38 ll= 3983.9 
+corn GDD_lb= 10 => optimal KDD_lower: 29 
+Loading panel for soy GDD_lb= 0 
+  N = 82450 
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+  kdd= 20 ll= 16389.7 
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+  kdd= 21 ll= 16893.2 
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+  kdd= 22 ll= 17401 
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+  kdd= 23 ll= 17920 
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+  kdd= 24 ll= 18475.5 
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+  kdd= 25 ll= 19072.2 
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+  kdd= 26 ll= 19690.9 
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+  kdd= 27 ll= 20297.6 
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+  kdd= 28 ll= 20844.6 
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+  kdd= 29 ll= 21267 
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+  kdd= 30 ll= 21493.5 
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+  kdd= 31 ll= 21481.5 
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+  kdd= 32 ll= 21225.8 
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+  kdd= 33 ll= 20747.8 
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+  kdd= 34 ll= 20107.4 
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+  kdd= 35 ll= 19367.7 
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+  kdd= 36 ll= 12903 
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+  kdd= 37 ll= 17890.1 
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+  kdd= 38 ll= 17335.4 
+soy GDD_lb= 0 => optimal KDD_lower: 30 
+Loading panel for soy GDD_lb= 10 
+  N = 82450 
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+  kdd= 20 ll= 17699.9 
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+  kdd= 21 ll= 18191.3 
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+  kdd= 22 ll= 18657.6 
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+  kdd= 23 ll= 19110.2 
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+  kdd= 24 ll= 19580.1 
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+  kdd= 25 ll= 20071 
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+  kdd= 26 ll= 20562.7 
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+  kdd= 27 ll= 21024.4 
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+  kdd= 28 ll= 21415.4 
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+  kdd= 29 ll= 21682.2 
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+  kdd= 30 ll= 21766.3 
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+  kdd= 31 ll= 21637.6 
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+  kdd= 32 ll= 21297.3 
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+  kdd= 33 ll= 20765.6 
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+  kdd= 34 ll= 20097.8 
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+  kdd= 35 ll= 19350.9 
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+  kdd= 36 ll= 13129.8 
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+  kdd= 37 ll= 17891.8 
+NOTE: 35/0 fixed-effect singletons were removed (35 observations).
+  kdd= 38 ll= 17349.8 
+soy GDD_lb= 10 => optimal KDD_lower: 30 
+Warning messages:
+1: In read_feather(pth) : 'read_feather' is deprecated.
+Use 'read_ipc_file' instead.
+See help("Deprecated")
+2: In read_feather(glue("{DATA}/yields/yieldData.feather")) :
+  'read_feather' is deprecated.
+Use 'read_ipc_file' instead.
+See help("Deprecated")
+3: In read_feather(pth) : 'read_feather' is deprecated.
+Use 'read_ipc_file' instead.
+See help("Deprecated")
+4: In read_feather(glue("{DATA}/yields/yieldData.feather")) :
+  'read_feather' is deprecated.
+Use 'read_ipc_file' instead.
+See help("Deprecated")
+5: In read_feather(pth) : 'read_feather' is deprecated.
+Use 'read_ipc_file' instead.
+See help("Deprecated")
+6: In read_feather(glue("{DATA}/yields/yieldData.feather")) :
+  'read_feather' is deprecated.
+Use 'read_ipc_file' instead.
+See help("Deprecated")
+7: In read_feather(pth) : 'read_feather' is deprecated.
+Use 'read_ipc_file' instead.
+See help("Deprecated")
+8: In read_feather(glue("{DATA}/yields/yieldData.feather")) :
+  'read_feather' is deprecated.
+Use 'read_ipc_file' instead.
+See help("Deprecated")
+Saved threshold_grid_search.csv with 76 rows

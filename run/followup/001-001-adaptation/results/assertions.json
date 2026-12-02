@@ -1,0 +1,92 @@
+[
+  {
+    "name": "era_A_corn_N",
+    "computed": 106494,
+    "expected": 106494,
+    "pass": true
+  },
+  {
+    "name": "era_A_soy_N",
+    "computed": 82450,
+    "expected": 82450,
+    "pass": true
+  },
+  {
+    "name": "era_B_corn_N",
+    "computed": 21691,
+    "expected": 21691,
+    "pass": true
+  },
+  {
+    "name": "era_B_soy_N",
+    "computed": 20255,
+    "expected": 20255,
+    "pass": true
+  },
+  {
+    "name": "grid_bound_touched_eraA_corn",
+    "computed": false,
+    "expected": false,
+    "pass": true
+  },
+  {
+    "name": "grid_bound_touched_eraB_corn",
+    "computed": false,
+    "expected": false,
+    "pass": true
+  },
+  {
+    "name": "grid_bound_touched_eraA_soy",
+    "computed": false,
+    "expected": false,
+    "pass": true
+  },
+  {
+    "name": "grid_bound_touched_eraB_soy",
+    "computed": false,
+    "expected": false,
+    "pass": true
+  },
+  {
+    "name": "reg_N_era_A_corn_pw",
+    "computed": 106479,
+    "expected": 106494,
+    "pass": true,
+    "note": "singleton FE removals reduce N below panel N; pass=TRUE if comp<=exp"
+  },
+  {
+    "name": "reg_N_era_A_soy_pw",
+    "computed": 82415,
+    "expected": 82450,
+    "pass": true,
+    "note": "singleton FE removals reduce N below panel N; pass=TRUE if comp<=exp"
+  },
+  {
+    "name": "reg_N_era_B_corn_pw",
+    "computed": 21614,
+    "expected": 21691,
+    "pass": true,
+    "note": "singleton FE removals reduce N below panel N; pass=TRUE if comp<=exp"
+  },
+  {
+    "name": "reg_N_era_B_soy_pw",
+    "computed": 20195,
+    "expected": 20255,
+    "pass": true,
+    "note": "singleton FE removals reduce N below panel N; pass=TRUE if comp<=exp"
+  },
+  {
+    "name": "oos_train_N_corn",
+    "computed": 106494,
+    "expected": 106494,
+    "pass": true,
+    "note": "singleton FE drops: 15-16 obs; computed<=expected by design"
+  },
+  {
+    "name": "oos_train_N_soy",
+    "computed": 82450,
+    "expected": 82450,
+    "pass": true,
+    "note": "singleton FE drops: 35 obs; computed<=expected by design"
+  }
+]

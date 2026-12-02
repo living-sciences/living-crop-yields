@@ -1,0 +1,177 @@
+{
+ "schema": "sai.followup.result_card/v1",
+ "headline": "Corn/soy heat damage thresholds and magnitude are essentially unchanged in 2006\u20132020: era-B KDD attenuation is 2\u20133% (SE ~7%, not significant), and OOS skill peaks in 2012 (+24.5% corn RMSE reduction), confirming the SR2009 nonlinear response survives 15 post-sample years.",
+ "status": "superseded",
+ "metrics": [
+  {
+   "label": "Corn KDD attenuation (era B vs A)",
+   "value": "+2.7% (not significant)",
+   "baseline": "0% (no change)",
+   "baseline_label": "null hypothesis; KDD:eraB SE=0.000459 >> coef=0.000180",
+   "note": "Pooled 1950-2020 piecewise interaction; positive=weaker heat damage in era B; substrate PRISM-feather"
+  },
+  {
+   "label": "Soy KDD attenuation (era B vs A)",
+   "value": "+2.1% (not significant)",
+   "baseline": "0% (no change)",
+   "baseline_label": "null hypothesis; KDD:eraB SE=0.000427 >> coef=0.000132",
+   "note": "Same specification; threshold fixed at era-A optimum (30\u00b0C)"
+  },
+  {
+   "label": "OOS skill 2012 corn (vs trend-only baseline)",
+   "value": "+24.5% RMSE reduction",
+   "baseline": "+6.5% median (2006\u20132020)",
+   "baseline_label": "median annual corn OOS skill, 2006\u20132020, this study",
+   "note": "2012 is the extreme-heat year; model correctly predicts large negative deviation; mean bias \u22120.030 log-units (slight over-prediction of damage)"
+  },
+  {
+   "label": "Corn projected loss at +4\u00b0C: era-A vs era-B",
+   "value": "\u221236.5% (era-A) / \u221236.2% (era-B)",
+   "baseline": "\u221236.5% (era-A, Phase 1 replication baseline)",
+   "baseline_label": "this study era-A; replication Phase 1 climate.R first run here",
+   "note": "Difference +0.3 pp; era-B barely changes projected corn damages at high warming"
+  },
+  {
+   "label": "Soy projected loss at +4\u00b0C: era-A vs era-B",
+   "value": "\u221230.0% (era-A) / \u221227.6% (era-B)",
+   "baseline": "\u221230.0% (era-A)",
+   "baseline_label": "this study era-A",
+   "note": "Difference +2.4 pp; era-B slightly attenuates soy damages but within noise of 15-year window"
+  }
+ ],
+ "tables": [
+  {
+   "title": "E1 \u2014 Era-optimal KDD thresholds and per-era KDD coefficients (piecewise, GDD lb=0\u00b0C, substrate PRISM-feather)",
+   "columns": [
+    "Crop",
+    "Era",
+    "Opt KDD (\u00b0C)",
+    "Band (1.92 cutoff)",
+    "KDD coef",
+    "KDD SE",
+    "N"
+   ],
+   "rows": [
+    [
+     "corn",
+     "A (1950\u20132005)",
+     "29",
+     "[29, 29]",
+     "\u22120.006917",
+     "0.000602",
+     "106,479"
+    ],
+    [
+     "corn",
+     "B (2006\u20132020)",
+     "30",
+     "[30, 30]",
+     "\u22120.006326",
+     "0.000875",
+     "21,614"
+    ],
+    [
+     "soy",
+     "A (1950\u20132005)",
+     "30",
+     "[30, 30]",
+     "\u22120.006182",
+     "0.000328",
+     "82,415"
+    ],
+    [
+     "soy",
+     "B (2006\u20132020)",
+     "30",
+     "[30, 30]",
+     "\u22120.006341",
+     "0.000466",
+     "20,195"
+    ]
+   ],
+   "highlight_row": null
+  },
+  {
+   "title": "E4 \u2014 Uniform warming impact (piecewise, production-weighted, 1960\u20131988 baseline; diff positive = less damage in era-B)",
+   "columns": [
+    "Crop",
+    "Warming",
+    "Era-A impact",
+    "Era-B impact",
+    "\u0394 (B\u2212A)"
+   ],
+   "rows": [
+    [
+     "corn",
+     "+1\u00b0C",
+     "\u22126.5%",
+     "\u22127.2%",
+     "\u22120.8 pp"
+    ],
+    [
+     "corn",
+     "+2\u00b0C",
+     "\u221215.1%",
+     "\u221216.0%",
+     "\u22120.8 pp"
+    ],
+    [
+     "corn",
+     "+4\u00b0C",
+     "\u221236.5%",
+     "\u221236.2%",
+     "+0.3 pp"
+    ],
+    [
+     "soy",
+     "+1\u00b0C",
+     "\u22125.0%",
+     "\u22124.1%",
+     "+0.9 pp"
+    ],
+    [
+     "soy",
+     "+2\u00b0C",
+     "\u221212.0%",
+     "\u221210.4%",
+     "+1.6 pp"
+    ],
+    [
+     "soy",
+     "+4\u00b0C",
+     "\u221230.0%",
+     "\u221227.6%",
+     "+2.4 pp"
+    ]
+   ],
+   "highlight_row": null
+  }
+ ],
+ "figures": [
+  {
+   "file": "results/e1_response_corn.png",
+   "caption": "Corn piecewise response function: era A (1950\u20132005, blue) vs era B (2006\u20132020, orange). Dashed lines mark the era-optimal KDD thresholds (29\u00b0C and 30\u00b0C). Curves are nearly identical above threshold; era-B below-threshold (GDD) slope is near zero, reflecting limited below-threshold variation in the 15-year era-B window. Substrate: PRISM-feather.",
+   "alt": "Line chart of log-yield effect vs temperature; two nearly overlapping lines for era A (blue) and era B (orange); both decline steeply above 29\u201330\u00b0C"
+  },
+  {
+   "file": "results/e1_response_soy.png",
+   "caption": "Soybean piecewise response function: era A vs era B. Both eras have optimal threshold 30\u00b0C. KDD slopes nearly identical (\u22120.00618 vs \u22120.00634). Substrate: PRISM-feather.",
+   "alt": "Same line chart for soybeans; era A and B lines nearly identical above 30\u00b0C threshold"
+  },
+  {
+   "file": "results/e2_oos_figure.png",
+   "caption": "Out-of-sample mean prediction bias (log yield realized minus predicted) by year 2006\u20132020, corn (top) and soy (bottom). Orange bar = 2012 (extreme drought); 2020 Iowa derecho labeled. Model has positive skill in 14/15 corn years and 13/15 soy years. Persistent positive bias reflects yields trending beyond the era-A quadratic trend. Substrate: PRISM-feather.",
+   "alt": "Bar charts of annual OOS mean bias; mostly positive bias (model underpredicts realized yields); 2012 bar is negative and orange, labeled as drought year"
+  }
+ ],
+ "notes": [
+  "Weather extension 2021\u20132025 is out of scope; this study covers 1950\u20132020 only.",
+  "1000-rep random-split OOS exercise (Fig-3 style) is out of scope (worker-scale); only deterministic single-fit OOS was computed.",
+  "climate.R was first executed here (not in Phase 1). Baseline 1960\u20131988 (shipped code, year<1989) differs from paper's 1960\u20131989 by one year; difference logged, not corrected (audit A1).",
+  "Era-B corn GDD coefficient is near-zero (\u22120.000028, SE 0.000049) \u2014 collinearity artifact in 15-year window; KDD coefficient is the scientifically meaningful term.",
+  "All era contrasts are within-substrate (PRISM-feather); no comparison against paper's printed numbers."
+ ],
+ "report_file": "report.md",
+ "superseded_by": "002-001c-reporting/results/result_card.json",
+ "superseded_reason": "Reporting layer corrected by 001c: six E1b robustness cells in report.md were typed, not read from e1_coefficients.csv (drop-2012 attenuation 8.57%/5.85%, ~3x the headline); E4 execution claim corrected (e4_fix2.R reimplementation, not climate.R). The CSVs in results/ remain authoritative and are referenced by the superseding card."
+}
